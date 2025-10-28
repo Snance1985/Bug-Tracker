@@ -1,0 +1,50 @@
+@model midterm_project.Models.Bug
+
+<h1>Create Bug Report</h1>
+
+<form asp-action="Create" method="post" enctype="multipart/form-data">
+    <div class="form-group">
+        <label asp-for="Title"></label>
+        <input asp-for="Title" class="form-control" />
+        <span asp-validation-for="Title" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Description"></label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="StepsToReproduce"></label>
+        <textarea asp-for="StepsToReproduce" class="form-control"></textarea>
+        <span asp-validation-for="StepsToReproduce" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="EvidenceLinks"></label>
+        <input asp-for="EvidenceLinks" class="form-control" />
+        <span asp-validation-for="EvidenceLinks" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Severity"></label>
+        <select asp-for="Severity" class="form-control">
+            <option>Low</option>
+            <option>Medium</option>
+            <option>High</option>
+            <option>Critical</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label asp-for="Status"></label>
+        <select asp-for="Status" class="form-control">
+            <option>Open</option>
+            <option>In Progress</option>
+            <option>Resolved</option>
+            <option>Closed</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label asp-for="ScreenshotPath"></label>
+        <input asp-for="ScreenshotPath" type="file" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary mt-2">Create</button>
+    <a asp-action="Index" class="btn btn-secondary mt-2">Cancel</a>
+</form>

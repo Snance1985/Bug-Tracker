@@ -1,32 +1,30 @@
-using midterm_project.Migrations;
 using midterm_project.Repositories;
-using midterm_project.Models;
+using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
+// Add services
 builder.Services.AddControllersWithViews();
-builder.Services.AddSqlite<ShopDbContext>("Data Source=ShopDatabase.db");
-builder.Services.AddScoped<IShopRepository, EFShopRepository>();
+builder.Services.AddDbContext<BugDbContext>(options =>
+    options.UseSqlite("Data Source=BugDatabase.db"));
+builder.Services.AddScoped<IBugRepository, EFBugRepository>();
+
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
+// Configure pipeline
 if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Home/Error");
-    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
     app.UseHsts();
 }
 
 app.UseHttpsRedirection();
 app.UseStaticFiles();
-
 app.UseRouting();
-
 app.UseAuthorization();
 
 app.MapControllerRoute(
     name: "default",
-    pattern: "{controller=Home}/{action=Index}/{id?}");
+    pattern: "{controller=BugReports}/{action=Index}/{id?}");
 
 app.Run();

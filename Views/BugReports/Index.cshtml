@@ -1,0 +1,38 @@
+@model IEnumerable<midterm_project.Models.Bug>
+
+<h1>Bug Reports</h1>
+
+<p><a class="btn btn-primary" asp-action="Create">Create New Bug</a></p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Severity</th>
+            <th>Status</th>
+            <th>Screenshot</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var bug in Model)
+        {
+            <tr>
+                <td>@bug.Title</td>
+                <td>@bug.Severity</td>
+                <td>@bug.Status</td>
+                <td>
+                    @if(!string.IsNullOrEmpty(bug.ScreenshotPath))
+                    {
+                        <img src="@bug.ScreenshotPath" style="width:100px;"/>
+                    }
+                </td>
+                <td>
+                    <a class="btn btn-info btn-sm" asp-action="Details" asp-route-id="@bug.BugId">Details</a>
+                    <a class="btn btn-warning btn-sm" asp-action="Edit" asp-route-id="@bug.BugId">Edit</a>
+                    <a class="btn btn-danger btn-sm" asp-action="Delete" asp-route-id="@bug.BugId">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

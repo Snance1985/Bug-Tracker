@@ -1,30 +1,30 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\sean_\\Desktop\\backend-dotnet\\midterm-project\\midterm-project.csproj": {}
+    "D:\\stuff from passport\\Bethel Tech\\coding classes\\backend-dotnet\\midterm-project\\midterm-project.csproj": {}
   },
   "projects": {
-    "C:\\Users\\sean_\\Desktop\\backend-dotnet\\midterm-project\\midterm-project.csproj": {
+    "D:\\stuff from passport\\Bethel Tech\\coding classes\\backend-dotnet\\midterm-project\\midterm-project.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\sean_\\Desktop\\backend-dotnet\\midterm-project\\midterm-project.csproj",
+        "projectUniqueName": "D:\\stuff from passport\\Bethel Tech\\coding classes\\backend-dotnet\\midterm-project\\midterm-project.csproj",
         "projectName": "midterm-project",
-        "projectPath": "C:\\Users\\sean_\\Desktop\\backend-dotnet\\midterm-project\\midterm-project.csproj",
-        "packagesPath": "C:\\Users\\sean_\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\sean_\\Desktop\\backend-dotnet\\midterm-project\\obj\\",
+        "projectPath": "D:\\stuff from passport\\Bethel Tech\\coding classes\\backend-dotnet\\midterm-project\\midterm-project.csproj",
+        "packagesPath": "C:\\Users\\13609\\.nuget\\packages\\",
+        "outputPath": "D:\\stuff from passport\\Bethel Tech\\coding classes\\backend-dotnet\\midterm-project\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\sean_\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\13609\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
-          "net7.0"
+          "net8.0"
         ],
         "sources": {
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net7.0": {
-            "targetAlias": "net7.0",
+          "net8.0": {
+            "targetAlias": "net8.0",
             "projectReferences": {}
           }
         },
@@ -32,21 +32,30 @@
           "warnAsError": [
             "NU1605"
           ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
         }
       },
       "frameworks": {
-        "net7.0": {
-          "targetAlias": "net7.0",
+        "net8.0": {
+          "targetAlias": "net8.0",
           "dependencies": {
             "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
               "target": "Package",
-              "version": "[7.0.10, )"
+              "version": "[9.0.10, )"
             },
             "Microsoft.EntityFrameworkCore.Sqlite": {
               "target": "Package",
-              "version": "[7.0.10, )"
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
+              "target": "Package",
+              "version": "[9.0.0, )"
             }
           },
           "imports": [
@@ -68,7 +77,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.400\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.415/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

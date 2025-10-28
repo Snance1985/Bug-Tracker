@@ -1,0 +1,21 @@
+@model midterm_project.Models.Bug
+
+<h1>@Model.Title</h1>
+
+<p><strong>Description:</strong> @Model.Description</p>
+<p><strong>Steps:</strong> @Model.StepsToReproduce</p>
+<p><strong>Evidence:</strong> @Model.EvidenceLinks</p>
+<p><strong>Severity:</strong> @Model.Severity</p>
+<p><strong>Status:</strong> @Model.Status</p>
+
+@if (!string.IsNullOrEmpty(Model.ScreenshotPath))
+{
+    <div>
+        <img src="@Model.ScreenshotPath" style="max-width:500px;" />
+    </div>
+}
+
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.BugId" class="btn btn-warning">Edit</a>
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+</p>

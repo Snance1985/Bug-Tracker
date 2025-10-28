@@ -66,3 +66,140 @@ C:\Users\sean_\Desktop\backend-dotnet\midterm-project\obj\Debug\net7.0\refint\mi
 C:\Users\sean_\Desktop\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.pdb
 C:\Users\sean_\Desktop\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.genruntimeconfig.cache
 C:\Users\sean_\Desktop\backend-dotnet\midterm-project\obj\Debug\net7.0\ref\midterm-project.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\appsettings.Development.json
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\appsettings.json
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\midterm-project.staticwebassets.runtime.json
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\midterm-project.exe
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\midterm-project.deps.json
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\midterm-project.runtimeconfig.json
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\midterm-project.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\midterm-project.pdb
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Humanizer.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Microsoft.Data.Sqlite.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Mono.TextTemplating.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\SQLitePCLRaw.batteries_v2.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\SQLitePCLRaw.core.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\SQLitePCLRaw.provider.e_sqlite3.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\System.CodeDom.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\alpine-arm\native\libe_sqlite3.so
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\alpine-arm64\native\libe_sqlite3.so
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\alpine-x64\native\libe_sqlite3.so
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\browser-wasm\nativeassets\net7.0\e_sqlite3.a
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-arm\native\libe_sqlite3.so
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-arm64\native\libe_sqlite3.so
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-armel\native\libe_sqlite3.so
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-mips64\native\libe_sqlite3.so
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-s390x\native\libe_sqlite3.so
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-x64\native\libe_sqlite3.so
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-x86\native\libe_sqlite3.so
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\win-arm\native\e_sqlite3.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\win-arm64\native\e_sqlite3.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\win-x64\native\e_sqlite3.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\win-x86\native\e_sqlite3.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.csproj.AssemblyReference.cache
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.GeneratedMSBuildEditorConfig.editorconfig
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.AssemblyInfoInputs.cache
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.AssemblyInfo.cs
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.csproj.CoreCompileInputs.cache
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.MvcApplicationPartsAssemblyInfo.cache
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.RazorAssemblyInfo.cache
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.RazorAssemblyInfo.cs
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\staticwebassets\msbuild.midterm-project.Microsoft.AspNetCore.StaticWebAssets.props
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\staticwebassets\msbuild.build.midterm-project.props
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.midterm-project.props
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.midterm-project.props
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\staticwebassets.pack.json
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\staticwebassets.build.json
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\staticwebassets.development.json
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\scopedcss\bundle\midterm-project.styles.css
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\scopedcss\projectbundle\midterm-project.bundle.scp.css
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.csproj.CopyComplete
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\refint\midterm-project.dll
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.pdb
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.genruntimeconfig.cache
+H:\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\ref\midterm-project.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\appsettings.Development.json
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\appsettings.json
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\midterm-project.staticwebassets.runtime.json
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\midterm-project.exe
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\midterm-project.deps.json
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\midterm-project.runtimeconfig.json
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\midterm-project.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\midterm-project.pdb
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Humanizer.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Microsoft.Data.Sqlite.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\Mono.TextTemplating.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\SQLitePCLRaw.batteries_v2.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\SQLitePCLRaw.core.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\System.CodeDom.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\alpine-arm\native\libe_sqlite3.so
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\alpine-arm64\native\libe_sqlite3.so
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\alpine-x64\native\libe_sqlite3.so
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\browser-wasm\nativeassets\net7.0\e_sqlite3.a
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\bin\Debug\net7.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.csproj.AssemblyReference.cache
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.GeneratedMSBuildEditorConfig.editorconfig
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.AssemblyInfoInputs.cache
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.AssemblyInfo.cs
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.csproj.CoreCompileInputs.cache
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.MvcApplicationPartsAssemblyInfo.cache
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.RazorAssemblyInfo.cache
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.RazorAssemblyInfo.cs
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.sourcelink.json
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\staticwebassets.build.json
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\staticwebassets.development.json
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\staticwebassets\msbuild.midterm-project.Microsoft.AspNetCore.StaticWebAssets.props
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\staticwebassets\msbuild.build.midterm-project.props
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.midterm-project.props
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.midterm-project.props
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\staticwebassets.pack.json
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\scopedcss\bundle\midterm-project.styles.css
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\scopedcss\projectbundle\midterm-project.bundle.scp.css
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-.AC2445FB.Up2Date
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\refint\midterm-project.dll
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.pdb
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\midterm-project.genruntimeconfig.cache
+D:\stuff from passport\Bethel Tech\coding classes\backend-dotnet\midterm-project\obj\Debug\net7.0\ref\midterm-project.dll
